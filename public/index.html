@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091523">
+<meta name="description" content="Zanzonez: map products for Puerto Vallarta and Bahía de Banderas, books in English and Spanish, music, creative work and digital products.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Zanzonez | Maps · Publications · Music · Creative Studio</title>
+<meta name="zanzonez-build" content="V17 2026-12-05">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23091523'/%3E%3Crect x='14' y='14' width='36' height='36' rx='6' transform='rotate(45 32 32)' fill='none' stroke='%23dfb877' stroke-width='3'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23dfb877'%3EZ%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cormorant-500.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{--bg:#08121f;--bg2:#0f2237;--panel:#12263b;--panel2:#17324c;--text:#eef3f8;--muted:#b9c8d9;--gold:#dfb877;--line:#35516e;--hero-image:url('assets/hero-1920.webp')}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:linear-gradient(180deg,#08121f,#0d1a2c 30%,#0a1726);color:var(--text);line-height:1.55}img{max-width:100%;display:block}a{color:inherit}button{font:inherit;cursor:pointer}.container{width:min(1180px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:50;background:#091522ef;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff18}.toprow{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px}.logo{display:flex;gap:12px;align-items:center;text-decoration:none}.logo-mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:10px;transform:rotate(45deg);display:grid;place-items:center;color:var(--gold);font:700 23px Georgia,serif}.logo-mark span{transform:rotate(-45deg)}.logo-text strong{display:block;font:500 24px Georgia,serif;letter-spacing:.11em}.logo-text small{display:block;color:var(--gold);letter-spacing:.22em;font-size:9px}.navwrap{display:flex;align-items:center;gap:14px}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{text-decoration:none;color:#d7e0e9;font-weight:600;font-size:.88rem}.nav a:hover,.nav a.active{color:var(--gold)}.lang-toggle{display:flex;gap:6px;align-items:center;background:#102338;border:1px solid #3c536d;border-radius:999px;padding:5px}.lang-toggle button{border:0;background:transparent;color:#dfe8ef;padding:7px 12px;border-radius:999px;font-weight:700}.lang-toggle button.active{background:var(--gold);color:#112033}.menu-btn{display:none;background:transparent;border:1px solid #52657b;color:white;border-radius:8px;padding:8px 12px}.hero{position:relative;min-height:min(84vh,760px);background-image:linear-gradient(90deg,#071220f0 0%,#071220cc 35%,#0712208c 62%,#07122066 100%),var(--hero-image);background-size:cover;background-position:center center;display:flex;align-items:center;border-bottom:1px solid #ffffff24}.hero:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 78% 24%,#ffffff10,transparent 23%),radial-gradient(circle at 60% 70%,#d6b57e18,transparent 24%);pointer-events:none}.hero-inner{position:relative;padding:100px 0 110px;max-width:760px}.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}.hero h1{font:400 clamp(3rem,6vw,6rem)/1.04 Georgia,serif;letter-spacing:-.04em;margin:18px 0 16px}.hero p{font-size:1.06rem;color:#d6e0e9;max-width:620px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;border-radius:8px;padding:13px 18px;border:1px solid var(--gold);background:var(--gold);color:#102132;font-weight:800}.btn.alt{background:#16314b;color:white;border-color:#6680a0}.btn:hover{filter:brightness(1.06)}.section{padding:76px 0}.section.alt{background:linear-gradient(180deg,#102338,#0e2135)}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:28px}.section-head h2{font:400 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;margin:10px 0}.section-head p{max-width:560px;color:var(--muted)}.statbar{background:#0f2236;border-bottom:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:18px 10px;border-right:1px solid var(--line)}.stat:last-child{border-right:0}.stat strong{display:block;color:var(--gold);font:400 1.35rem Georgia,serif}.stat span{font-size:.85rem;color:var(--muted)}.venture-grid,.map-grid,.book-grid,.music-grid,.app-grid{display:grid;gap:18px}.venture-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.map-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.book-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.music-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.app-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{background:linear-gradient(180deg,#13283e,#102236);border:1px solid #344e69;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px #00000022}.venture-card{padding:22px}.venture-card .icon{width:48px;height:48px;border-radius:12px;border:1px solid #4d6378;display:grid;place-items:center;color:var(--gold);font-size:1.6rem;background:#20354d}.venture-card h3{margin:14px 0 8px;font:400 1.35rem Georgia,serif}.venture-card p{margin:0;color:var(--muted);font-size:.92rem}.media-card .media{aspect-ratio:4/5;background:#10263d;overflow:hidden}.media-card .media img{width:100%;height:100%;object-fit:cover}.media-card .body{padding:16px 16px 18px}.kicker{font-size:.74rem;letter-spacing:.17em;text-transform:uppercase;color:var(--gold);font-weight:800}.media-card h3{margin:10px 0 8px;font-size:1.05rem;line-height:1.3}.media-card p{margin:0;color:var(--muted);font-size:.88rem}.meta{margin-top:10px;font-size:.78rem;color:#d8b57b;font-weight:700}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.linkbtn{display:inline-flex;align-items:center;justify-content:center;padding:10px 13px;border-radius:8px;background:#18324d;color:white;text-decoration:none;border:1px solid #556f8b;font-weight:700;font-size:.84rem}.linkbtn.primary{background:var(--gold);border-color:var(--gold);color:#122131}.feature{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#16314a,#0e2032);border:1px solid #34516e;border-radius:18px;padding:26px}.feature .visual{border-radius:14px;overflow:hidden;min-height:260px;background:#11253a}.feature .visual img{width:100%;height:100%;object-fit:cover}.feature h3{font:400 2rem Georgia,serif;margin:.25rem 0 1rem}.feature p{color:var(--muted)}.pillrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.pill{padding:8px 11px;border:1px solid #51667d;border-radius:999px;color:#dde7f1;font-size:.78rem;background:#18324c}.music-thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#20354f,#66486a);position:relative;display:grid;place-items:center}.music-thumb img{width:100%;height:100%;object-fit:cover}.play{position:absolute;width:64px;height:64px;border-radius:50%;background:#0d1623d1;border:1px solid #ffffff33;display:grid;place-items:center;color:white;font-size:1.4rem}.notice{padding:18px 20px;background:#12283c;border-left:3px solid var(--gold);border-radius:10px;color:var(--muted)}.footer{padding:36px 0;background:#050c16;border-top:1px solid #ffffff18;color:#a9bbcd}.footer-grid{display:flex;justify-content:space-between;gap:24px;align-items:flex-start}.footer-links{display:flex;gap:16px;flex-wrap:wrap}.small{font-size:.86rem;color:var(--muted)}@media (max-width:1020px){.venture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.map-grid,.music-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}@media (max-width:760px){.container{width:min(100% - 24px,620px)}.toprow{min-height:70px}.logo-text strong{font-size:20px}.logo-text small{font-size:8px}.menu-btn{display:block}.navwrap{position:relative}.nav{display:none;position:absolute;top:54px;right:0;left:auto;min-width:240px;background:#081523;border:1px solid #31485f;border-radius:12px;padding:10px;flex-direction:column}.nav.open{display:flex}.nav a{padding:10px 8px}.hero{min-height:620px;background-position:62% center}.hero-inner{padding:82px 0 84px}.hero h1{font-size:clamp(2.75rem,11vw,4.3rem)}.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}.stat:last-child{border-bottom:0}.section{padding:56px 0}.section-head{display:block}.venture-grid,.map-grid,.book-grid,.music-grid,.app-grid{grid-template-columns:1fr}.lang-toggle button{padding:6px 10px;font-size:.84rem}}
+/* V9 — image-forward landing page */
+.hero{min-height:760px;background-image:linear-gradient(90deg,rgba(5,13,25,.68) 0%,rgba(5,13,25,.18) 45%,rgba(5,13,25,.01) 80%),var(--hero-image)!important;background-position:center 54%;background-size:cover;isolation:isolate}
+.hero:after{opacity:.18}
+.hero-inner{max-width:690px;margin-left:max(18px,calc((100vw - 1180px)/2));margin-right:auto;padding:40px 36px;background:rgba(5,15,28,.69);border:1px solid #b8d0e32c;border-radius:20px;backdrop-filter:blur(5px);box-shadow:0 20px 60px #0007}
+.hero h1{font-size:clamp(2.7rem,5.2vw,5.15rem)}
+.hero .buttons{gap:10px}
+.hero .buttons .btn{font-size:.92rem;padding:12px 16px;min-height:46px}
+.category-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:30px}
+.category-buttons .btn{width:100%;text-align:center;justify-content:center}
+@media(max-width:760px){
+ .hero{min-height:720px;background-position:60% center;background-image:linear-gradient(180deg,rgba(5,13,25,.28) 0%,rgba(5,13,25,.06) 43%,rgba(5,13,25,.13) 100%),var(--hero-image)!important;align-items:end}
+ .hero-inner{width:calc(100% - 24px);max-width:none;margin:100px auto 30px;padding:26px 20px;background:rgba(5,15,28,.78)}
+ .hero h1{font-size:clamp(2.6rem,9vw,3.75rem)}
+ .category-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .category-buttons .btn{padding:12px 9px;font-size:.85rem}
+}
+@media(max-width:370px){.category-buttons{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* V10 - review-only: faithful original hero image, no duplicate nav, complete book covers */
+.topbar .toprow{min-height:68px}
+.topbar .navwrap{margin-left:auto}
+.lang-toggle{padding:2px;gap:1px;border-radius:999px}
+.lang-toggle button{padding:4px 7px;font-size:11px;min-width:27px;min-height:27px}
+.hero{position:relative;isolation:isolate;min-height:clamp(680px,82vh,850px);background:none!important;overflow:hidden}
+.hero::after{display:none!important;content:none!important}
+.hero-original-image{position:absolute;z-index:-1;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:1;filter:none;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:680px;margin-left:max(22px,calc((100vw - 1180px)/2));margin-right:auto;padding:32px 34px;background:rgba(4,13,24,.68);border:1px solid rgba(202,219,233,.17);border-radius:18px;backdrop-filter:none;box-shadow:0 18px 50px #020a146b}
+.hero h1{font-size:clamp(2.8rem,5.3vw,5.4rem)}
+.category-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.category-buttons .btn{font-size:.85rem;line-height:1.28;padding:12px 10px;min-height:48px}
+.book-grid .media{aspect-ratio:3/4;background:#071422;padding:10px;display:grid;place-items:center}
+.book-grid .media img{width:100%;height:100%;object-fit:contain;object-position:center;max-height:400px}
+.app-card .app-art{background:#081827;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.app-card .app-art img{width:100%;height:100%;object-fit:contain;object-position:center}
+@media(max-width:760px){
+ .topbar .toprow{min-height:64px}
+ .hero{min-height:730px;align-items:end}
+ .hero-original-image{object-position:52% center}
+ .hero-inner{width:calc(100% - 24px);max-width:none;margin:90px auto 24px;padding:25px 20px;background:rgba(5,14,27,.72)}
+ .category-buttons{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .category-buttons .btn{font-size:.83rem;min-height:46px}
+ .book-grid .media{aspect-ratio:3/4}
+ .app-card .app-art{aspect-ratio:4/3}
+}
+@media(max-width:380px){.category-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.category-buttons .btn{padding:11px 7px}}
+
+
+/* V11 navigation and interactive concept GIS demonstrations */
+html{scroll-padding-top:78px}
+.back-to-top{position:fixed;z-index:110;right:18px;bottom:22px;display:flex;align-items:center;gap:7px;background:#dfb877;color:#0c1c2d;border:1px solid #eed29d;border-radius:999px;padding:11px 17px;font-size:.86rem;font-weight:800;box-shadow:0 5px 22px #0008;opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .2s,transform .2s}
+.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.map-explore-btn{background:#dfb877;border:0;border-radius:7px;color:#0a1b2d;padding:10px 13px;font-weight:800;margin-top:15px;width:100%;text-align:center}
+.map-explore-btn:focus-visible,.back-to-top:focus-visible,.map-control:focus-visible,.map-layer input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.map-grid .media-card .media{cursor:pointer}
+.map-demo{margin-top:24px;border:1px solid #506780;background:#0c1d31;border-radius:16px;overflow:hidden;scroll-margin-top:92px}
+.map-demo[hidden]{display:none!important}
+.map-demo-head{display:flex;align-items:start;justify-content:space-between;gap:12px;padding:20px 22px;border-bottom:1px solid #3a5270}
+.map-demo-head h3{font:400 1.7rem Georgia,serif;margin:4px 0}
+.map-demo-head p{color:#b7c7d8;margin:0;font-size:.89rem}
+.map-demo-layout{display:grid;grid-template-columns:minmax(0,1fr) 225px}
+.map-stage{position:relative;min-width:0;background:#102a42}
+.map-stage>svg{width:100%;height:auto;aspect-ratio:1000/620;display:block;touch-action:none;cursor:grab;user-select:none}
+.map-stage svg.dragging{cursor:grabbing}
+.map-stage svg [data-feature]{cursor:pointer;outline:none}
+.map-stage svg [data-feature]:focus .map-point-inner,.map-stage svg [data-feature]:hover .map-point-inner{stroke:white;stroke-width:5}
+.map-demo-disclaimer{position:absolute;left:12px;bottom:12px;max-width:75%;background:#071322e6;color:#fff4d8;font-size:.67rem;padding:8px 10px;border:1px solid #b99b5e88;border-radius:7px;pointer-events:none}
+.map-sidebar{padding:15px;background:#102238;border-left:1px solid #3b536b;display:flex;flex-direction:column;gap:14px}
+.map-sidebar h4{font-size:.78rem;letter-spacing:.13em;color:#e1bd83;text-transform:uppercase;margin:0 0 8px}
+.map-controls{display:flex;flex-wrap:wrap;gap:7px}
+.map-control{background:#1c3956;color:white;border:1px solid #59718a;border-radius:7px;padding:9px 12px;min-height:39px;font-weight:700}
+.map-layer{display:flex;align-items:center;gap:8px;font-size:.84rem;color:#e3ecf4;margin:8px 0;cursor:pointer}
+.map-layer input{accent-color:#dcb575;width:17px;height:17px}
+.map-info{border:1px solid #53657b;background:#07192c;border-radius:8px;padding:11px;min-height:100px;color:#eaf0f5;font-size:.82rem;line-height:1.5}
+.map-info strong{display:block;color:#e6c18b;margin-bottom:5px}
+.map-info p{margin:0;color:#c2d0df}
+.map-demo-end{padding:12px 20px;border-top:1px solid #3a5270;display:flex;align-items:center;gap:15px;justify-content:space-between}
+.map-demo-end button{border:1px solid #546d87;background:#1b3752;color:white;border-radius:7px;padding:8px 12px;font-weight:700}
+.map-svg-label{font-family:Arial,sans-serif;font-weight:700;font-size:18px;paint-order:stroke;stroke:#102136;stroke-width:5px;stroke-linejoin:round;fill:#fff}
+.map-svg-label-small{font:600 13px Arial,sans-serif;fill:#e8edf3;paint-order:stroke;stroke:#102136;stroke-width:4}
+@media(max-width:800px){.map-demo-layout{grid-template-columns:1fr}.map-sidebar{border-left:0;border-top:1px solid #3b536b;display:grid;grid-template-columns:1fr 1fr;gap:14px}.map-sidebar .map-info-wrap{grid-column:1/-1}}
+@media(max-width:500px){.map-demo-head{padding:16px}.map-demo-head h3{font-size:1.3rem}.map-sidebar{grid-template-columns:1fr}.map-sidebar .map-info-wrap{grid-column:auto}.map-demo-disclaimer{font-size:.58rem;max-width:88%;left:6px;bottom:6px;padding:6px}.back-to-top{right:10px;bottom:10px;padding:10px 12px;font-size:.78rem}.map-svg-label{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+
+
+/* V12: optional online OpenStreetMap geographic basemap; self-contained SVG demo remains offline fallback */
+.osm-live-map{position:absolute;inset:0;z-index:2;height:100%;min-height:340px;background:#182d3b}
+.osm-live-map[hidden]{display:none!important}
+.osm-modebar{position:absolute;top:10px;right:10px;z-index:10;background:#061624ed;color:#f2e8d5;border:1px solid #bd9763aa;border-radius:9px;padding:6px;display:flex;align-items:center;gap:8px;max-width:70%;font-size:11px}
+.osm-modebar[hidden]{display:none!important}
+.osm-modebar button{padding:7px 9px;border:1px solid #d5b478;background:#122f49;color:#f9e9ca;border-radius:6px;font-weight:700;cursor:pointer}
+.map-stage .leaflet-container{font-family:Inter,Arial,sans-serif}
+.map-stage .leaflet-popup-content-wrapper{background:#0e263a;color:#eaf2f9;border:1px solid #d6b377;border-radius:9px}
+.map-stage .leaflet-popup-tip{background:#0e263a}
+.map-stage .leaflet-control-attribution{color:#17283b!important;background:#fffdf3e3!important;font-size:10px!important}
+.map-stage .leaflet-control-attribution a{color:#0b4e7b!important}
+.map-stage .leaflet-control-zoom a{background:#102b45;color:#f2e4c7;border-color:#7b6748}
+.map-stage .leaflet-control-zoom a:hover{background:#244b63;color:white}
+.osm-demo-marker{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#0b2137;border:3px solid #e4b56f;color:#f5dc9e;font-weight:800;font-size:15px;box-shadow:0 2px 6px #0008}
+@media(max-width:760px){.osm-live-map{min-height:300px}.osm-modebar{top:7px;right:7px;font-size:10px;max-width:95%}.map-stage{min-height:290px}}
+.osm-modebar{max-width:min(90%,560px);flex-wrap:wrap}.osm-modebar #osmTileStatus{line-height:1.35}.osm-modebar button{white-space:nowrap}
+
+/* V14: polished details that sit atop the stable V13 design */
+.gis-product-guide{margin-top:24px;border:1px solid #3b5571;border-radius:16px;background:linear-gradient(140deg,#10253a,#0b1d30);padding:25px}
+.product-guide-heading{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:20px}.product-guide-heading h3{margin:10px 0;font:400 clamp(1.5rem,2.6vw,2.1rem) Georgia,serif}.product-guide-heading p{max-width:450px;color:#b7c8d8;font-size:.88rem;margin:0}.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.guide-grid article{background:#173047;border:1px solid #38516c;border-radius:12px;padding:17px}.guide-grid h4{font-size:1.04rem;margin:9px 0}.guide-grid p{font-size:.85rem;color:#bbc9d8;line-height:1.6;min-height:88px}.guide-icon{font-size:26px;color:#e2ba76}.guide-status{display:inline-block;border:1px solid #736346;padding:6px 9px;border-radius:99px;color:#f3cc8b;font-size:.69rem}
+.edition-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:5px 0 22px}.edition-toolbar>span:first-child{color:#d9e3ef;font-weight:700}.edition-buttons{display:flex;flex-wrap:wrap;gap:7px}.edition-btn{border-radius:999px;border:1px solid #4b627e;background:#172c44;color:#e0eaf5;padding:9px 14px;font-size:.83rem}.edition-btn.active,.edition-btn:focus-visible{background:#dfb877;border-color:#dfb877;color:#112035;font-weight:800}.edition-toolbar #bookCount{margin-left:auto}
+.contact-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px}.contact-information,.contact-form{padding:25px}.contact-information h3{font:400 1.8rem Georgia,serif;margin:14px 0}.contact-information>p{font-size:.9rem;color:#b5c5d6}.contact-steps{margin:20px 0}.contact-steps>div{display:flex;align-items:center;gap:14px;border-top:1px solid #314b66;padding:9px 0}.contact-steps span{font-family:Georgia,serif;color:#dcb678;font-size:1.25rem}.contact-steps p{margin:0;font-size:.88rem;color:#d8e2ed}.contact-form{display:flex;flex-direction:column;gap:10px}.contact-form label{font-size:.85rem;font-weight:700;color:#e5edf4}.contact-form select,.contact-form input,.contact-form textarea{width:100%;border-radius:8px;border:1px solid #56718d;background:#091c2e;color:#f0f4f9;padding:12px;font:inherit;font-size:.93rem}.contact-form textarea{resize:vertical}.contact-form :is(input,textarea)::placeholder{color:#94a7bc}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}.contact-actions .btn{cursor:pointer}.contact-status{min-height:1.5em;color:#e6c587;font-size:.87rem}.contact-form :focus-visible,.edition-btn:focus-visible{outline:2px solid #e5bb77;outline-offset:3px}#contact{scroll-margin-top:75px}
+@media(max-width:830px){.guide-grid{grid-template-columns:1fr}.guide-grid p{min-height:0}.product-guide-heading{display:block}.contact-layout{grid-template-columns:1fr}.edition-toolbar #bookCount{margin-left:0}}
+@media(max-width:560px){.gis-product-guide,.contact-information,.contact-form{padding:17px}.contact-actions .btn{flex:1 1 180px}.edition-toolbar{align-items:flex-start;flex-direction:column}.edition-toolbar #bookCount{margin-left:0}}
+
+/* V16 Phase 1: fonts, menu, focus, layout polish */
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(assets/fonts/inter-400.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(assets/fonts/inter-600.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(assets/fonts/inter-700.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(assets/fonts/inter-800.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:500;font-display:swap;src:url(assets/fonts/cormorant-500.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;font-display:swap;src:url(assets/fonts/cormorant-600.woff2) format('woff2')}
+body{font-family:Inter,'Segoe UI',Arial,sans-serif}
+.hero h1,.section-head h2,.venture-card h3,.feature h2,.map-demo-head h3,.contact-information h3,.logo-text strong,.logo-mark,.stat strong,.contact-steps span{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+.hero h1{font-weight:600;letter-spacing:-.01em}
+.section-head h2{font-size:clamp(2.2rem,4.2vw,3.3rem);letter-spacing:-.005em}
+.logo-text strong{font-weight:600;font-size:26px}
+.stat strong{font-size:1.7rem;font-weight:600}
+.leaflet-container .leaflet-attribution-flag{width:12px!important;height:8px!important;display:inline!important}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--gold);color:#0c1c2d;padding:10px 14px;border-radius:8px;font-weight:800;text-decoration:none}
+.skip-link:focus{top:10px}
+:where(a,button,select,input,textarea,[tabindex]):focus-visible{outline:3px solid #f1cf8f;outline-offset:3px;border-radius:6px}
+/* header menu */
+.topbar .navwrap{gap:22px}
+.nav{gap:4px 20px;flex-wrap:nowrap}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:.9rem;font-weight:600;color:#d7e0e9;white-space:nowrap}
+.nav a.active{color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+.lang-toggle button{min-width:44px;min-height:38px;font-size:12px}
+.menu-btn{align-items:center;justify-content:center;width:46px;height:44px;padding:0}
+.menu-btn svg{width:22px;height:22px}
+@media(max-width:1060px){
+ .menu-btn{display:inline-flex}
+ .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#071322f8;border-bottom:1px solid #ffffff22;padding:6px 18px 14px;box-shadow:0 16px 30px #0009}
+ .topbar.menu-open .nav{display:flex}
+ .nav a{padding:6px 4px;border-bottom:1px solid #ffffff14;font-size:1rem}
+ .nav a.active{box-shadow:none}
+ .topbar .navwrap{gap:10px;position:static}
+ .topbar .toprow{position:static}
+}
+@media(max-width:560px){
+ .logo{gap:9px}.logo-mark{width:32px;height:32px;font-size:19px}
+ .logo-text strong{font-size:20px;letter-spacing:.08em}
+ .lang-toggle button{min-width:40px;min-height:36px}
+ .menu-btn{width:44px}
+}
+@media(max-width:360px){.toprow{gap:8px}.logo-mark{width:28px;height:28px;font-size:16px}.logo-text strong{font-size:17px;letter-spacing:.05em}.lang-toggle button{min-width:36px;padding:4px 6px}.topbar .navwrap{gap:6px}}
+/* hero */
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-actions .btn{min-height:50px;padding:13px 22px;font-size:.95rem}
+.hero p{font-size:1.1rem;line-height:1.6}
+/* portfolio cards */
+.venture-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+a.venture-card{display:flex;flex-direction:column;text-decoration:none;transition:border-color .2s,transform .2s}
+a.venture-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.venture-card .icon svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.venture-card .more{display:inline-block;margin-top:auto;padding-top:12px;color:var(--gold);font-weight:700;font-size:.85rem}
+@media(max-width:1020px){.venture-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.venture-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.venture-grid{grid-template-columns:1fr}}
+/* map cards */
+.map-card .status{display:inline-block;margin-top:12px;border:1px solid #736346;padding:5px 9px;border-radius:99px;color:#f3cc8b;font-size:.72rem}
+.map-card .planned{margin-top:10px;font-size:.84rem;color:#c9d6e3}
+.map-explore-btn{background:transparent;border:1px solid var(--gold);color:var(--gold);min-height:44px}
+.map-explore-btn:hover{background:#dfb87722}
+.gis-note{margin-top:20px;color:var(--muted);font-size:.9rem}
+/* books: two columns on phones */
+@media(max-width:760px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book-grid .media-card .body{padding:12px}.book-grid .media-card h3{font-size:.92rem}.book-grid .linkbtn{padding:9px 10px;font-size:.78rem;width:100%}.book-grid .media{padding:6px}}
+/* music */
+.music-grid .media-card p{display:none}
+/* creative */
+.feature h2{font-size:clamp(2rem,3.6vw,2.8rem);line-height:1.1;margin:.4rem 0 1rem;font-weight:500}
+.feature .visual{aspect-ratio:4/3;min-height:0}
+.feature .visual img{object-position:30% 50%}
+/* back to top: compact round button */
+.back-to-top{width:48px;height:48px;padding:0;justify-content:center;border-radius:50%;font-size:1.2rem}
+.back-to-top span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:500px){.back-to-top{right:12px;bottom:12px;width:44px;height:44px;padding:0}}
+/* footer */
+.footer-links a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.footer-links a:hover{color:var(--gold)}
+.copyright{margin-top:8px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+<header class="topbar" id="topbar">
+  <div class="container toprow">
+    <a class="logo" href="#top">
+      <div class="logo-mark" aria-hidden="true"><span>Z</span></div>
+      <div class="logo-text"><strong>ZANZONEZ</strong></div>
+    </a>
+    <div class="navwrap">
+      <nav class="nav" id="siteNav" aria-label="Main">
+        <a href="#gis" data-i18n="nav_gis">Mapping</a>
+        <a href="#publications" data-i18n="nav_publications">Publications</a>
+        <a href="#music" data-i18n="nav_music">Music</a>
+        <a href="#apps" data-i18n="nav_apps">Digital Products</a>
+        <a href="#creative" data-i18n="nav_creative">Creative Studio</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button id="langEn" class="active" type="button" lang="en">EN</button>
+        <button id="langEs" type="button" lang="es">ES</button>
+      </div>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" id="top" aria-label="Zanzonez">
+  <img class="hero-original-image" src="assets/hero-1920.webp" srcset="assets/hero-960.webp 960w, assets/hero-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+  <div class="container hero-inner">
+    <div class="eyebrow" data-i18n="hero_eyebrow">Maps · Books · Music · Digital products</div>
+    <h1 data-i18n="hero_title">Zanzonez</h1>
+    <p data-i18n="hero_text">Map products for Puerto Vallarta and Bahía de Banderas, books in English and Spanish, original music and digital products, all in one portfolio.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#contact" data-i18n="hero_btn_contact">Start a project</a>
+      <a class="btn alt" href="#ventures" data-i18n="hero_btn_explore">Explore the portfolio</a>
+    </div>
+  </div>
+</section>
+
+<section class="statbar">
+  <div class="container stats">
+    <div class="stat"><strong>5</strong><span data-i18n="stat_divisions">Core divisions</span></div>
+    <div class="stat"><strong>8</strong><span data-i18n="stat_books">Book editions on Amazon</span></div>
+    <div class="stat"><strong>3</strong><span data-i18n="stat_music">Song samples</span></div>
+    <div class="stat"><strong>2</strong><span data-i18n="stat_apps">App concepts</span></div>
+  </div>
+</section>
+
+<section class="section" id="ventures">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow" data-i18n="ventures_eyebrow">Portfolio</div><h2 data-i18n="ventures_title">Five divisions, one portfolio</h2></div>
+      <p data-i18n="ventures_text">Choose a division to see its work.</p>
+    </div>
+    <div class="venture-grid">
+      <a class="card venture-card" href="#gis"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></div><h3 data-i18n="venture1_title">Waypoint Mapping</h3><p data-i18n="venture1_text">Tourist, fishing and survival map products, starting with Puerto Vallarta and Bahía de Banderas.</p><span class="more" data-i18n="venture_more">View →</span></a>
+      <a class="card venture-card" href="#publications"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></div><h3 data-i18n="venture2_title">Waypoint Publications</h3><p data-i18n="venture2_text">Fiction, reflections and fishing guides in English and Spanish editions.</p><span class="more" data-i18n="venture_more">View →</span></a>
+      <a class="card venture-card" href="#music"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3 data-i18n="venture4_title">Waypoint Music</h3><p data-i18n="venture4_text">Original songs, with three samples ready to hear.</p><span class="more" data-i18n="venture_more">View →</span></a>
+      <a class="card venture-card" href="#apps"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3 data-i18n="venture5_title">Digital Products</h3><p data-i18n="venture5_text">GetCitizenReady and GetJob, app concepts in development.</p><span class="more" data-i18n="venture_more">View →</span></a>
+      <a class="card venture-card" href="#creative"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div><h3 data-i18n="venture3_title">Waypoint Creative Studio</h3><p data-i18n="venture3_text">Story concepts, visual direction and media design.</p><span class="more" data-i18n="venture_more">View →</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="gis">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Waypoint Mapping</div><h2 data-i18n="gis_title">Maps & cartography</h2></div>
+      <p data-i18n="gis_text">Three map collections built with ArcGIS Pro and cartographic design. Open a demo to explore each concept on a live map.</p>
+    </div>
+    <div class="map-grid" id="mapGrid"></div>
+    <div class="map-demo" id="gisMapDemo" hidden aria-label="Interactive GIS demonstration">
+      <div class="map-demo-head">
+        <div><div class="eyebrow">GIS / ESRI · <span id="mapDemoLabel">Interactive concept preview</span></div><h3 id="mapDemoTitle">Map Explorer</h3><p id="mapDemoIntro">Select and explore example features.</p></div>
+        <button class="map-control" id="mapDemoClose" type="button" aria-label="Close map explorer">✕</button>
+      </div>
+      <div class="map-demo-layout">
+        <div class="map-stage">
+          <svg id="interactiveGisMap" viewBox="0 0 1000 620" role="group" aria-label="Illustrative interactive map demo. Drag to pan, zoom with the buttons or mouse wheel; select markers to read details.">
+            <rect width="1000" height="620" fill="#14334b"/>
+          </svg>
+          <div id="osmMap" class="osm-live-map" role="application" aria-label="OpenStreetMap geographic base map with illustrative thematic GIS overlays" hidden></div>
+          <div class="osm-modebar" id="osmModebar" hidden><button type="button" id="mapModeToggle">Illustrated view</button><span id="osmTileStatus" aria-live="polite"></span></div>
+          <div class="map-demo-disclaimer" id="gisMapDisclaimer">ILLUSTRATIVE DEMO ONLY · Fictional data · Not for navigation, fishing decisions, or emergency use</div>
+        </div>
+        <aside class="map-sidebar">
+          <div><h4 id="mapToolsLabel">Explore</h4><div class="map-controls">
+            <button type="button" class="map-control" id="mapZoomIn" title="Zoom in" aria-label="Zoom in">＋</button>
+            <button type="button" class="map-control" id="mapZoomOut" title="Zoom out" aria-label="Zoom out">−</button>
+            <button type="button" class="map-control" id="mapReset" title="Reset map view">⤾</button>
+          </div></div>
+          <div><h4 id="mapLayersLabel">Map layers</h4>
+            <label class="map-layer"><input id="layerMarkers" type="checkbox" checked><span id="markerLayerLabel">Points of interest</span></label>
+            <label class="map-layer"><input id="layerRoutes" type="checkbox" checked><span id="routeLayerLabel">Routes & paths</span></label>
+            <label class="map-layer"><input id="layerTerrain" type="checkbox" checked><span id="terrainLayerLabel">Terrain / depth lines</span></label>
+          </div>
+          <div class="map-info-wrap"><h4 id="mapInfoLabel">Selected feature</h4><div id="gisMapInfo" class="map-info" aria-live="polite"><strong>Map explorer</strong><p>Click a point on the map to inspect it.</p></div></div>
+        </aside>
+      </div>
+      <div class="map-demo-end"><span class="small" id="mapHelpText">Drag to pan · Wheel or +/− to zoom · Tap markers for details</span><button id="gisMapBackToTop" type="button">↑ Back to top</button></div>
+    </div>
+
+    <p class="gis-note" data-i18n="gis_notice">Cards show concept artwork. Verified map editions with sources, legends and data dates will be published as each collection is completed.</p>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Waypoint Publications</div><h2 data-i18n="pub_title">Books & publishing</h2></div>
+      <p data-i18n="pub_text">Four titles, each in English and Spanish editions, available on Amazon.</p>
+    </div>
+    <div class="links" style="margin-bottom:24px">
+      <a class="linkbtn primary" href="https://www.amazon.com/stores/author/B0FM8SDSLN/allbooks" target="_blank" rel="noopener noreferrer" data-i18n="pub_btn_catalog">View Amazon All Books ↗</a>
+      <a class="linkbtn" href="https://www.amazon.com/author/waypoint_publishing" target="_blank" rel="noopener noreferrer" data-i18n="pub_btn_author">Visit Amazon Author Page ↗</a>
+      <a class="linkbtn" href="https://www.youtube.com/@Waypoint_Publishing" target="_blank" rel="noopener noreferrer" data-i18n="pub_btn_youtube">Visit Publishing Channel ↗</a>
+    </div>
+    <div class="edition-toolbar" aria-label="Book language filter">
+  <span id="editionFilterLabel">Filter book editions</span>
+  <div class="edition-buttons" role="group" aria-label="Book edition language">
+    <button type="button" class="edition-btn active" data-edition="ALL" aria-pressed="true" id="editionAll">All editions</button>
+    <button type="button" class="edition-btn" data-edition="EN" aria-pressed="false" id="editionEn">English</button>
+    <button type="button" class="edition-btn" data-edition="ES" aria-pressed="false" id="editionEs">Español</button>
+  </div>
+  <span id="bookCount" class="small" aria-live="polite"></span>
+</div>
+<div class="book-grid" id="bookGrid"></div>
+  </div>
+</section>
+
+<section class="section" id="music">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Waypoint Music</div><h2 data-i18n="music_title">Music</h2></div>
+      <p data-i18n="music_text">Three songs from Waypoint Music, offered as samples. Listen, then tell us about the song you have in mind.</p>
+    </div>
+    <div class="links" style="margin-bottom:24px"><a class="linkbtn primary" href="#contact" data-division="Waypoint Music" data-i18n="music_btn_request">Request a song</a><a class="linkbtn" href="https://www.youtube.com/@Waypoint_Music" target="_blank" rel="noopener noreferrer" data-i18n="music_btn_channel">Waypoint Music channel ↗</a></div>
+    <div class="music-grid" id="musicGrid"></div>
+  </div>
+</section>
+
+<section class="section alt" id="apps">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow" data-i18n="apps_eyebrow">Business Ventures</div><h2 data-i18n="apps_title">Digital products</h2></div>
+      <p data-i18n="apps_text">App concepts in development. Each preview shows the planned experience.</p>
+    </div>
+    <div class="app-grid">
+      <article class="card media-card app-card"><div class="app-art"><img src="assets/app-getcitizenready.webp" width="1000" height="1250" alt="GetCitizenReady app concept illustration, phone mockup" loading="lazy" decoding="async"></div><div class="body"><div class="kicker" data-i18n="app_kicker">App concept</div><h3>GetCitizenReady</h3><p data-i18n="app1_text">Study civics, practice the interview and track progress toward the U.S. citizenship test.</p><div class="links"><a class="linkbtn primary" href="apps/getcitizenready.html" target="_blank" rel="noopener noreferrer" data-i18n="app_btn_open">View preview ↗</a></div></div></article>
+      <article class="card media-card app-card"><div class="app-art"><img src="assets/app-getjob.webp" width="1000" height="1250" alt="GetJob career preparation app concept illustration, phone mockup" loading="lazy" decoding="async"></div><div class="body"><div class="kicker" data-i18n="app_kicker">App concept</div><h3>GetJob</h3><p data-i18n="app2_text">Search jobs, strengthen your résumé, prepare for interviews and track applications in one place.</p><div class="links"><a class="linkbtn primary" href="apps/getjob.html" target="_blank" rel="noopener noreferrer" data-i18n="app_btn_open">View preview ↗</a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="creative">
+  <div class="container">
+    <div class="feature">
+      <div>
+        <div class="eyebrow">Waypoint Creative Studio</div>
+        <h2 data-i18n="creative_title">Creative direction & story development</h2>
+        <p data-i18n="creative_text">Concept development, visual storytelling and media design for books, music and brand projects.</p>
+        <div class="pillrow">
+          <span class="pill" data-i18n="creative_pill1">Story concepts</span>
+          <span class="pill" data-i18n="creative_pill2">Visual direction</span>
+          <span class="pill" data-i18n="creative_pill3">Media design</span>
+        </div>
+        <div class="hero-actions"><a class="btn" href="#contact" data-division="Waypoint Creative Studio" data-i18n="creative_btn">Start a creative project</a></div>
+      </div>
+      <div class="visual"><img src="assets/hero-960.webp" width="960" height="540" alt="" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="contact" aria-labelledby="contactTitle">
+  <div class="container">
+    <div class="section-head"><div><div class="eyebrow" id="contactEyebrow">LET'S COLLABORATE</div><h2 id="contactTitle">Start a conversation</h2></div><p id="contactDescription">Maps, publishing, music, creative work or a business idea: tell us what you have in mind.</p></div>
+    <div class="contact-layout">
+      <div class="contact-information card">
+        <div class="eyebrow" id="contactWhy">BUSINESS INQUIRIES</div>
+        <h3 id="contactLead">Find the right connection</h3>
+        <p id="contactLeadDesc">Pick the division that fits, describe your project, then copy the message or open it in your email app.</p>
+        <div class="contact-steps">
+          <div><span>01</span><p id="contactStep1">Select the venture.</p></div>
+          <div><span>02</span><p id="contactStep2">Describe your request without sensitive information.</p></div>
+          <div><span>03</span><p id="contactStep3">Copy your message or open a draft; enter the recipient yourself.</p></div>
+        </div>
+        <p class="small" id="contactSafety">Please leave out passwords, ID numbers or payment details.</p>
+      </div>
+      <form class="contact-form card" id="inquiryForm" autocomplete="off" novalidate>
+        <label for="inquiryDivision" id="contactDivisionLabel">Business division</label>
+        <select id="inquiryDivision" required>
+          <option value="Waypoint Mapping">Waypoint Mapping</option>
+          <option value="Waypoint Publications">Waypoint Publications</option>
+          <option value="Waypoint Music">Waypoint Music</option>
+          <option value="Waypoint Creative Studio">Waypoint Creative Studio</option>
+          <option value="Business Ventures">Digital Products</option>
+        </select>
+        <label for="inquiryTopic" id="contactTopicLabel">What are you interested in?</label>
+        <input id="inquiryTopic" maxlength="120" placeholder="e.g., GIS mapping project inquiry" required/>
+        <label for="inquiryDetails" id="contactDetailsLabel">Brief project details</label>
+        <textarea id="inquiryDetails" rows="5" maxlength="1800" placeholder="Describe your goals, general scope, or question..." required></textarea>
+        <p class="small" id="contactDraftHint">The information stays in this browser until you choose to copy or open an email draft.</p>
+        <div class="contact-actions">
+          <button class="btn" type="button" id="copyInquiry">Copy inquiry</button>
+          <button class="btn alt" type="button" id="draftInquiry">Open email draft ↗</button>
+        </div>
+        <p class="contact-status" id="inquiryStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <strong>Zanzonez</strong>
+      <p class="small" data-i18n="footer_text">Maps, books, music, creative work and digital products. Map artwork shown is concept preview.</p>
+      <p class="small copyright">© 2026 Zanzonez</p>
+    </div>
+    <nav class="footer-links small" aria-label="Footer">
+      <a href="#gis" data-i18n="nav_gis">Mapping</a>
+      <a href="#publications" data-i18n="nav_publications">Publications</a>
+      <a href="#music" data-i18n="nav_music">Music</a>
+      <a href="#apps" data-i18n="nav_apps">Digital Products</a>
+      <a href="#creative" data-i18n="nav_creative">Creative Studio</a>
+      <a href="#contact" id="footerContactLink">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+const BOOK_COVERS = {"chronicles-en": {"src": "assets/cover-chronicles-en.webp", "w": 520, "h": 924}, "chronicles-es": {"src": "assets/cover-chronicles-es.webp", "w": 520, "h": 924}, "fishing-en": {"src": "assets/cover-fishing-en.webp", "w": 520, "h": 663}, "fishing-es": {"src": "assets/cover-fishing-es.webp", "w": 520, "h": 666}, "fallout-en": {"src": "assets/cover-fallout-en.webp", "w": 520, "h": 780}, "fallout-es": {"src": "assets/cover-fallout-es.webp", "w": 520, "h": 780}, "captains-en": {"src": "assets/cover-captains-en.webp", "w": 520, "h": 830}, "captains-es": {"src": "assets/cover-captains-es.webp", "w": 520, "h": 830}};
+const MAP_IMAGES = {"tourist-travel": "assets/map-tourist.webp", "fishing-maps": "assets/map-fishing.webp", "survival-maps": "assets/map-survival.webp"};
+</script>
+<script>
+const BOOKS = [{"key": "captains-es", "title_en": "Código del Capitán: Misión Completa", "title_es": "Código del Capitán: Misión Completa", "lang": "ES", "category_en": "Maritime fiction", "category_es": "Ficción marítima", "link": "https://www.amazon.com/dp/B0FHJBH6JX", "img": "captains-es.png"}, {"key": "captains-en", "title_en": "Captain’s Code: Mission Complete", "title_es": "Captain’s Code: Mission Complete", "lang": "EN", "category_en": "Maritime fiction", "category_es": "Maritime fiction", "link": "https://www.amazon.com/dp/B0GFNVL3WR", "img": "captains-en.jpg"}, {"key": "fallout-es", "title_en": "Éxodo Radioactivo: Cuando se Lanzaron los Misiles", "title_es": "Éxodo Radioactivo: Cuando se Lanzaron los Misiles", "lang": "ES", "category_en": "Post-apocalyptic fiction", "category_es": "Ficción postapocalíptica", "link": "https://www.amazon.com/dp/B0FMPHN9V7", "img": "fallout-es.png"}, {"key": "fallout-en", "title_en": "Fallout Exodus: When the Missiles Launched", "title_es": "Fallout Exodus: When the Missiles Launched", "lang": "EN", "category_en": "Post-apocalyptic fiction", "category_es": "Post-apocalyptic fiction", "link": "https://www.amazon.com/dp/B0FMLSGF37", "img": "fallout-en.png"}, {"key": "chronicles-es", "title_en": "Crónicas de Sabiduría: Años de Percepción y Evolución", "title_es": "Crónicas de Sabiduría: Años de Percepción y Evolución", "lang": "ES", "category_en": "Reflections", "category_es": "Reflexiones", "link": "https://www.amazon.com/dp/B0FCDNF68K", "img": "chronicles-es.jpg"}, {"key": "chronicles-en", "title_en": "Chronicles of Wisdom: Years of Insight and Evolution", "title_es": "Chronicles of Wisdom: Years of Insight and Evolution", "lang": "EN", "category_en": "Reflections", "category_es": "Reflections", "link": "https://www.amazon.com/dp/B0FC8VN4LP", "img": "chronicles-en.jpg"}, {"key": "fishing-es", "title_en": "Introducción a la Pesca Deportiva de Mar y Playa", "title_es": "Introducción a la Pesca Deportiva de Mar y Playa", "lang": "ES", "category_en": "Fishing education", "category_es": "Educación de pesca", "link": "https://www.amazon.com/dp/B0F6CXMX4W", "img": "fishing-es.png"}, {"key": "fishing-en", "title_en": "Introduction to Sea and Beach Sport Fishing", "title_es": "Introduction to Sea and Beach Sport Fishing", "lang": "EN", "category_en": "Fishing education", "category_es": "Fishing education", "link": "https://www.amazon.com/dp/B0F6D8TN6C", "img": "fishing-en.png"}];
+const MAPS = [{"title_en": "Tourist & Travel Maps", "title_es": "Mapas turísticos y de viaje", "desc_en": "Visitor maps for Puerto Vallarta and Bahía de Banderas: landmarks, beaches, walking routes and printable area maps.", "desc_es": "Mapas para visitantes de Puerto Vallarta y Bahía de Banderas: sitios de interés, playas, rutas a pie y mapas imprimibles.", "status_en": "First collection · in production", "status_es": "Primera colección · en producción"}, {"title_en": "Fishing Maps", "title_es": "Mapas de pesca", "desc_en": "Coastal reference maps for anglers: launch points and coverage notes, with depth data from licensed sources.", "desc_es": "Mapas costeros de referencia para pescadores: puntos de salida y cobertura, con profundidades de fuentes con licencia.", "status_en": "Concept · not for navigation", "status_es": "Concepto · no apto para navegación"}, {"title_en": "Survival Maps", "title_es": "Mapas de supervivencia", "desc_en": "Terrain, documented access and trail classifications for preparedness and expedition planning.", "desc_es": "Relieve, accesos documentados y clasificación de senderos para preparación y expediciones.", "status_en": "Concept · not for emergencies", "status_es": "Concepto · no apto para emergencias"}];
+const MUSIC = [{"id": "f8u28huEyj8", "url": "https://www.youtube.com/watch?v=f8u28huEyj8", "title_en": "El Colimense", "title_es": "El Colimense"}, {"id": "TlIE5PDYdOI", "url": "https://www.youtube.com/watch?v=TlIE5PDYdOI", "title_en": "Tu Amor Nos Hizo Fuertes", "title_es": "Tu Amor Nos Hizo Fuertes"}, {"id": "jgu6PsLNRQQ", "url": "https://www.youtube.com/watch?v=jgu6PsLNRQQ", "title_en": "Ramis Birthday Song · Hombre · Regional", "title_es": "Ramis Birthday Song · Hombre · Regional"}];
+const I18N = {
+  en: {
+    nav_ventures:'Portfolio', nav_creative:'Creative Studio', nav_gis:'Mapping', nav_publications:'Publications', nav_music:'Music', nav_apps:'Digital Products', nav_contact:'Contact', skip:'Skip to content',
+    hero_eyebrow:'Maps · Books · Music · Digital products', hero_title:'Zanzonez', hero_text:'Map products for Puerto Vallarta and Bahía de Banderas, books in English and Spanish, original music and digital products, all in one portfolio.', hero_btn_contact:'Start a project', hero_btn_explore:'Explore the portfolio',
+    stat_divisions:'Divisions', stat_books:'Book editions on Amazon', stat_music:'Song samples', stat_apps:'App concepts',
+    ventures_eyebrow:'Portfolio', ventures_title:'Five divisions, one portfolio', ventures_text:'Choose a division to see its work.', venture_more:'View →',
+    venture1_title:'Waypoint Mapping', venture1_text:'Tourist, fishing and survival map products, starting with Puerto Vallarta and Bahía de Banderas.', venture2_title:'Waypoint Publications', venture2_text:'Fiction, reflections and fishing guides in English and Spanish editions.', venture3_title:'Waypoint Creative Studio', venture3_text:'Story concepts, visual direction and media design.', venture4_title:'Waypoint Music', venture4_text:'Original songs, with three samples ready to hear.', venture5_title:'Digital Products', venture5_text:'GetCitizenReady and GetJob, app concepts in development.',
+    gis_title:'Maps & cartography', gis_text:'Three map collections built with ArcGIS Pro and cartographic design. Open a demo to explore each concept on a live map.', gis_notice:'Cards show concept artwork. Verified map editions with sources, legends and data dates will be published as each collection is completed.',
+    pub_title:'Books & publishing', pub_text:'Four titles, each in English and Spanish editions, available on Amazon.', pub_btn_catalog:'All books on Amazon ↗', pub_btn_author:'Author page ↗', pub_btn_youtube:'Publishing channel ↗',
+    creative_title:'Creative direction & story development', creative_text:'Concept development, visual storytelling and media design for books, music and brand projects.', creative_pill1:'Story concepts', creative_pill2:'Visual direction', creative_pill3:'Media design', creative_btn:'Start a creative project',
+    music_title:'Music', music_text:'Three songs from Waypoint Music, offered as samples. Listen, then tell us about the song you have in mind.', music_btn_channel:'Waypoint Music channel ↗', music_btn_request:'Request a song',
+    apps_eyebrow:'Business Ventures', apps_title:'Digital products', apps_text:'App concepts in development. Each preview shows the planned experience.', app1_text:'Study civics, practice the interview and track progress toward the U.S. citizenship test.', app2_text:'Search jobs, strengthen your résumé, prepare for interviews and track applications in one place.', app_btn_open:'View preview ↗', app_kicker:'App concept',
+    footer_text:'Maps, books, music, creative work and digital products. Map artwork shown is concept preview.',
+    amazon_btn:'View on Amazon ↗', map_btn:'View venture', music_btn:'Listen on YouTube ↗', map_type:'Map collection', music_type:'Song sample', lang:'English', planned:'Demo', open_demo:'Open live map demo'
+  },
+  es: {
+    nav_ventures:'Portafolio', nav_creative:'Estudio creativo', nav_gis:'Mapas', nav_publications:'Publicaciones', nav_music:'Música', nav_apps:'Productos digitales', nav_contact:'Contacto', skip:'Ir al contenido',
+    hero_eyebrow:'Mapas · Libros · Música · Productos digitales', hero_title:'Zanzonez', hero_text:'Mapas de Puerto Vallarta y Bahía de Banderas, libros en inglés y español, música original y productos digitales, reunidos en un solo portafolio.', hero_btn_contact:'Iniciar un proyecto', hero_btn_explore:'Ver el portafolio',
+    stat_divisions:'Divisiones', stat_books:'Ediciones en Amazon', stat_music:'Canciones de muestra', stat_apps:'Apps en desarrollo',
+    ventures_eyebrow:'Portafolio', ventures_title:'Cinco divisiones, un portafolio', ventures_text:'Elige una división para ver su trabajo.', venture_more:'Ver →',
+    venture1_title:'Waypoint Mapping', venture1_text:'Mapas turísticos, de pesca y de supervivencia, comenzando con Puerto Vallarta y Bahía de Banderas.', venture2_title:'Waypoint Publications', venture2_text:'Ficción, reflexiones y guías de pesca en ediciones en inglés y español.', venture3_title:'Waypoint Creative Studio', venture3_text:'Conceptos de historia, dirección visual y diseño multimedia.', venture4_title:'Waypoint Music', venture4_text:'Canciones originales, con tres muestras para escuchar.', venture5_title:'Productos digitales', venture5_text:'GetCitizenReady y GetJob, apps en desarrollo.',
+    gis_title:'Mapas y cartografía', gis_text:'Tres colecciones de mapas creadas con ArcGIS Pro y diseño cartográfico. Abre una demostración para explorar cada concepto en un mapa real.', gis_notice:'Las tarjetas muestran arte conceptual. Las ediciones verificadas, con fuentes, leyendas y fechas de datos, se publicarán al completar cada colección.',
+    pub_title:'Libros y publicaciones', pub_text:'Cuatro títulos, cada uno en edición en inglés y en español, disponibles en Amazon.', pub_btn_catalog:'Todos los libros en Amazon ↗', pub_btn_author:'Página del autor ↗', pub_btn_youtube:'Canal de publicaciones ↗',
+    creative_title:'Dirección creativa y desarrollo de historias', creative_text:'Desarrollo de conceptos, narrativa visual y diseño multimedia para libros, música y proyectos de marca.', creative_pill1:'Conceptos de historia', creative_pill2:'Dirección visual', creative_pill3:'Diseño multimedia', creative_btn:'Iniciar un proyecto creativo',
+    music_title:'Música', music_text:'Tres canciones de Waypoint Music como muestra. Escúchalas y cuéntanos qué canción tienes en mente.', music_btn_channel:'Canal de Waypoint Music ↗', music_btn_request:'Solicitar una canción',
+    apps_eyebrow:'Proyectos empresariales', apps_title:'Productos digitales', apps_text:'Apps en desarrollo. Cada vista previa muestra la experiencia planeada.', app1_text:'Estudia civismo, practica la entrevista y sigue tu avance hacia el examen de ciudadanía de EE. UU.', app2_text:'Busca empleo, mejora tu currículum, prepárate para entrevistas y da seguimiento a tus solicitudes en un solo lugar.', app_btn_open:'Ver vista previa ↗', app_kicker:'App en desarrollo',
+    footer_text:'Mapas, libros, música, trabajo creativo y productos digitales. El arte de mapas mostrado es una vista conceptual.',
+    amazon_btn:'Ver en Amazon ↗', map_btn:'Ver proyecto', music_btn:'Escuchar en YouTube ↗', map_type:'Colección de mapas', music_type:'Canción de muestra', lang:'Español', planned:'Demo', open_demo:'Abrir demo en mapa real'
+  }
+};
+let currentLang='en';
+function t(key){return I18N[currentLang][key]||key}
+function applyLang(){
+  document.documentElement.lang=currentLang==='en'?'en':'es';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent=t(el.dataset.i18n); });
+  document.getElementById('langEn').classList.toggle('active',currentLang==='en');
+  document.getElementById('langEs').classList.toggle('active',currentLang==='es');
+  renderMaps(); renderBooks(); renderMusic();
+}
+function renderMaps(){
+  const grid=document.getElementById('mapGrid'); grid.innerHTML='';
+  MAPS.forEach(m=>{
+    const card=document.createElement('article'); card.className='card media-card';
+    card.className='card media-card map-card';
+    const mt=currentLang==='en'?m.title_en:m.title_es;
+    card.innerHTML=`<div class="media"><img src="${m.imgSrc}" width="760" height="950" loading="lazy" decoding="async" alt="${mt}: concept artwork"></div><div class="body"><div class="kicker">${t('map_type')}</div><h3>${mt}</h3><p>${currentLang==='en'?m.desc_en:m.desc_es}</p><span class="status">${currentLang==='en'?m.status_en:m.status_es}</span><button class="map-explore-btn" type="button">${t('open_demo')}</button></div>`;
+    const index=MAPS.indexOf(m);
+    card.querySelector('.map-explore-btn').addEventListener('click',()=>window.openGisDemo(index));
+    card.querySelector('.media').addEventListener('click',()=>window.openGisDemo(index));
+    grid.appendChild(card);
+  })
+}
+function renderBooks(){
+  const grid=document.getElementById('bookGrid'); grid.innerHTML='';
+  BOOKS.filter(b=>window.zanzonezEditionFilter==='ALL'||!window.zanzonezEditionFilter||b.lang===window.zanzonezEditionFilter).forEach(b=>{
+    const card=document.createElement('article'); card.className='card media-card';
+    const title=currentLang==='en'?b.title_en:b.title_es;
+    const cat=currentLang==='en'?b.category_en:b.category_es;
+    card.innerHTML=`<div class="media"><img src="${b.imgSrc}" width="${b.imgW}" height="${b.imgH}" loading="lazy" decoding="async" alt="${title}: book cover"></div><div class="body"><div class="kicker">${b.lang}</div><h3>${title}</h3><p>${cat}</p><div class="links"><a class="linkbtn primary" href="${b.link}" target="_blank" rel="noopener noreferrer">${t('amazon_btn')}</a></div></div>`;
+    grid.appendChild(card);
+  })
+}
+function renderMusic(){
+  const grid=document.getElementById('musicGrid'); grid.innerHTML='';
+  MUSIC.forEach(m=>{
+    const title=currentLang==='en'?m.title_en:m.title_es;
+    const card=document.createElement('article'); card.className='card media-card';
+    card.innerHTML=`<div class="music-thumb">${m.thumb?`<img src="${m.thumb}" width="480" height="360" loading="lazy" decoding="async" alt="">`:''}<div class="play" aria-hidden="true">▶</div></div><div class="body"><div class="kicker">${t('music_type')}</div><h3>${title}</h3><div class="links"><a class="linkbtn primary" href="${m.url}" target="_blank" rel="noopener noreferrer">${t('music_btn')}</a></div></div>`;
+    grid.appendChild(card);
+  })
+}
+// inject image paths
+BOOKS.forEach(b=>{const c=BOOK_COVERS[b.key];b.imgSrc=c.src;b.imgW=c.w;b.imgH=c.h;});
+MAPS[0].imgSrc = MAP_IMAGES['tourist-travel']; MAPS[1].imgSrc = MAP_IMAGES['fishing-maps']; MAPS[2].imgSrc = MAP_IMAGES['survival-maps'];
+MUSIC.forEach(m=>m.thumb='https://i.ytimg.com/vi/'+m.id+'/hqdefault.jpg');
+
+document.getElementById('langEn').addEventListener('click',()=>{currentLang='en';applyLang();});
+document.getElementById('langEs').addEventListener('click',()=>{currentLang='es';applyLang();});
+
+applyLang();
+
+// Local review build: open bundled HTML app demos as Blob documents.
+// Browsers commonly block direct navigation to data:text/html URLs.
+document.querySelectorAll('a[href^="data:text/html"]') .forEach(link => {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    try {
+      const href = link.getAttribute('href');
+      const payload = href.slice(href.indexOf(',')+1);
+      const raw = atob(payload);
+      const bytes = Uint8Array.from(raw, character => character.charCodeAt(0));
+      const url = URL.createObjectURL(new Blob([bytes], {type:'text/html;charset=utf-8'}));
+      window.open(url, '_blank', 'noopener,noreferrer');
+    } catch (error) {
+      alert('Unable to open the local app preview in this browser.');
+    }
+  });
+});
+
+</script>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑<span id="topButtonLabel">Back to top</span></button>
+<script>
+/* V16: header menu (phones), active section, division preset from buttons */
+(() => {
+ const bar=document.getElementById('topbar'), btn=document.getElementById('menuBtn'), nav=document.getElementById('siteNav');
+ const setOpen=open=>{bar.classList.toggle('menu-open',open);btn.setAttribute('aria-expanded',String(open));};
+ btn.addEventListener('click',()=>setOpen(!bar.classList.contains('menu-open')));
+ nav.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false);});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('menu-open')){setOpen(false);btn.focus();}});
+ document.addEventListener('click',e=>{if(!bar.contains(e.target))setOpen(false);});
+ const links=[...nav.querySelectorAll('a')];
+ const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>{entries.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id));}});},{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(s=>io.observe(s));
+  const hero=document.getElementById('top');
+  new IntersectionObserver(en=>{if(en[0].isIntersecting)links.forEach(a=>a.classList.remove('active'));},{threshold:.35}).observe(hero);
+ }
+ document.querySelectorAll('a[data-division]').forEach(a=>a.addEventListener('click',()=>{const s=document.getElementById('inquiryDivision');if(s)s.value=a.dataset.division;}));
+})();
+</script>
+
+<script>
+/* V11: Single-page navigation and self-contained, fictional GIS map demos.
+   No live basemaps or geospatially precise locations are represented. */
+(() => {
+ const byId=id=>document.getElementById(id);
+ const top=byId('backToTop');
+ const goTop=()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+ const updateTop=()=>top.classList.toggle('visible',window.scrollY>window.innerHeight);
+ window.addEventListener('scroll',updateTop,{passive:true});
+ top.addEventListener('click',goTop);
+ byId('gisMapBackToTop').addEventListener('click',goTop);
+ updateTop();
+ const scene=byId('interactiveGisMap');
+ const info=byId('gisMapInfo');
+ const viewer=byId('gisMapDemo');
+ const svgns='http://www.w3.org/2000/svg';
+ let current=0, view={x:0,y:0,w:1000,h:620};
+ let drag=null;
+ const i18n={
+  en:{preview:'Interactive concept preview',intro:['Explore a fictional coastal travel map with attractions and a sample route.','Explore fictional fishing zones, depth contours and sample waypoints.','Explore a fictional wilderness trail, terrain, water and campsites.'],layers:'Map layers',tools:'Explore',features:'Selected feature',markers:['Attractions','Fishing waypoints','Trail features'],routes:['Travel itinerary','Survey route','Hiking trail'],terrain:['Terrain contours','Depth contours','Elevation contours'],prompt:'Select a map marker to see sample details.',help:'Drag to pan · Wheel or +/− to zoom · Select markers',disclaimer:'ILLUSTRATIVE DEMO · Fictional locations and values · Not for real navigation, fishing, or emergencies',back:'Back to top',reset:'Reset view'},
+  es:{preview:'Vista interactiva conceptual',intro:['Explore un mapa turístico ficticio con lugares de interés y una ruta de ejemplo.','Explore zonas ficticias de pesca, curvas de profundidad y puntos de muestra.','Explore un sendero ficticio con relieve, agua y campamentos.'],layers:'Capas del mapa',tools:'Explorar',features:'Elemento seleccionado',markers:['Atracciones','Puntos de pesca','Elementos del sendero'],routes:['Itinerario turístico','Ruta de exploración','Sendero'],terrain:['Curvas de terreno','Curvas de profundidad','Curvas de elevación'],prompt:'Seleccione un punto del mapa para ver detalles de muestra.',help:'Arrastre para mover · Rueda o +/− para ampliar · Seleccione puntos',disclaimer:'DEMOSTRACIÓN ILUSTRATIVA · Ubicaciones y valores ficticios · No usar para navegar, pescar ni emergencias',back:'Volver al inicio',reset:'Reiniciar vista'}
+ };
+ const features=[
+  [
+   {x:175,y:185,icon:'★',en:'Clifftop Lookout',es:'Mirador del acantilado',a:'Elevated scenic viewpoint on a sample walking route.',b:'Mirador panorámico ficticio en una ruta peatonal de muestra.'},
+   {x:372,y:315,icon:'☼',en:'Harbor Village',es:'Pueblo del puerto',a:'A fictional visitor hub with services, docks, and a market.',b:'Centro ficticio con servicios para visitantes, muelles y mercado.'},
+   {x:585,y:392,icon:'●',en:'Sunset Beach',es:'Playa del atardecer',a:'A concept stop showing how beaches and amenities can be cataloged.',b:'Parada conceptual para organizar playas y servicios.'},
+   {x:777,y:240,icon:'✧',en:'Coastal Garden',es:'Jardín costero',a:'Example natural attraction linked to an itinerary.',b:'Atracción natural de ejemplo conectada con un itinerario.'}
+  ],
+  [
+   {x:205,y:228,icon:'⚓',en:'Harbor Launch',es:'Salida del puerto',a:'Illustrative trip starting point. Not a real marina.',b:'Punto de salida ilustrativo. No es una marina real.'},
+   {x:430,y:325,icon:'●',en:'Reef Survey A',es:'Arrecife de muestra A',a:'Example fishing waypoint with fictional species and no verified depth.',b:'Punto de pesca de ejemplo con especies ficticias y sin profundidad verificada.'},
+   {x:700,y:275,icon:'◆',en:'Offshore Zone B',es:'Zona de alta mar B',a:'Sample offshore area to illustrate waypoint notes and filtering.',b:'Área marina de muestra para ilustrar notas y filtros.'},
+   {x:790,y:475,icon:'●',en:'Observation Buoy',es:'Boya de observación',a:'Concept marker for environmental observation, not live telemetry.',b:'Marcador conceptual de observación, sin telemetría en tiempo real.'}
+  ],
+  [
+   {x:150,y:450,icon:'⌂',en:'Trailhead',es:'Inicio del sendero',a:'Illustrative access point. No real-world coordinates.',b:'Punto ilustrativo de acceso. Sin coordenadas reales.'},
+   {x:350,y:370,icon:'▲',en:'Ridge Viewpoint',es:'Mirador de la cresta',a:'Sample elevated waypoint; grades and elevation are not surveyed.',b:'Punto elevado de muestra; pendientes y elevaciones sin medición.'},
+   {x:560,y:445,icon:'◆',en:'Water Reference',es:'Referencia de agua',a:'Fictional water-source symbol. Never rely on it for survival.',b:'Símbolo ficticio de fuente de agua. No utilizar para supervivencia.'},
+   {x:820,y:180,icon:'⌂',en:'Demo Campsite',es:'Campamento ficticio',a:'Example campsite record with sample route connectivity.',b:'Registro de campamento ficticio conectado a una ruta de muestra.'}
+  ]
+ ];
+ const titles=[['Tourist & Travel Maps','Mapas Turísticos y de Viaje'],['Fishing Maps','Mapas de Pesca'],['Survival Maps','Mapas de Supervivencia']];
+ const state=()=>i18n[document.documentElement.lang==='es'?'es':'en'];
+ const lang=()=>document.documentElement.lang==='es'?'es':'en';
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const setView=()=>scene.setAttribute('viewBox',`${view.x} ${view.y} ${view.w} ${view.h}`);
+ const linePaths=[];
+ for(let i=0;i<12;i++){
+   let d='';
+   for(let x=0;x<=1000;x+=20){const y=70+i*45 + Math.sin((x/110)+i*.45)*17 + Math.cos(x/64+i)*9; d+=`${x===0?'M':'L'}${x} ${y.toFixed(1)} `;}
+   linePaths.push(`<path d="${d}" fill="none" stroke="${i%3===0?'#dfb877':'#b3d0de'}" stroke-opacity="${i%3===0?'.36':'.16'}" stroke-width="1.6"/>`);
+ }
+ function baseLayers(type){
+  if(type===0)return `
+   <rect width="1000" height="620" fill="#153b55"/><path d="M0 0H1000V160Q845 130 777 165T600 260Q515 324 440 267T225 300Q92 340 0 265Z" fill="#52775f"/>
+   <path d="M0 0H1000V125Q850 105 765 132T597 224Q520 270 437 231T215 256Q88 292 0 230Z" fill="#365a54"/>
+   <path d="M0 265Q92 340 225 300T440 267Q515 324 600 260T777 165Q845 130 1000 160" fill="none" stroke="#e6ca85" stroke-width="15" stroke-opacity=".75"/>
+   <g opacity=".25" stroke="#a4d8df" fill="none"><path d="M40 560Q280 470 370 560T730 532T1000 559"/><path d="M50 590Q280 500 360 590T750 560T1000 588"/></g>`;
+  if(type===1)return `<rect width="1000" height="620" fill="#0d3859"/><path d="M0 0H310Q260 100 305 205Q290 310 210 390Q165 470 0 530Z" fill="#496754"/>
+    <path d="M310 0Q260 100 305 205Q290 310 210 390Q165 470 0 530" fill="none" stroke="#efd197" stroke-width="13"/>
+    <g stroke="#6baac4" stroke-opacity=".3" stroke-width="3" fill="none"><path d="M372 -40Q250 160 390 325T250 660"/><path d="M490 -40Q380 175 520 333T380 660"/><path d="M615 -40Q520 185 650 340T500 660"/><path d="M740 -40Q635 190 770 340T625 660"/></g>`;
+  return `<rect width="1000" height="620" fill="#263d43"/><path d="M0 0H1000V620H0Z" fill="#384e4b"/>
+     <path d="M0 0Q240 115 390 75T700 5Q840 0 1000 80V0Z" fill="#536058"/>
+     <path d="M0 520Q260 475 400 570T770 545T1000 430V620H0Z" fill="#344247"/>
+     <path d="M470 0Q540 145 480 245T570 405Q510 485 615 620" stroke="#6ba4ba" stroke-width="23" opacity=".6" fill="none"/>`;
+ }
+ function sceneFor(type){
+   const pts=features[type];
+   const routes=[
+    'M175 185 Q255 212 372 315 T585 392 Q680 385 777 240',
+    'M205 228 Q300 170 430 325 Q580 378 700 275 T790 475',
+    'M150 450 Q235 394 350 370 Q444 300 560 445 Q690 398 820 180'
+   ];
+   let terrain=(type===1?linePaths.map((p,i)=>p.replace(/stroke-opacity="[^"]+"/,`stroke-opacity="${i%3===0?'.24':'.1'}"`)):linePaths).join('');
+   const feat=pts.map((p,i)=>`<g data-feature="${i}" role="button" tabindex="0" aria-label="${esc(lang()==='es'?p.es:p.en)}"><circle cx="${p.x}" cy="${p.y}" r="25" fill="#051525" stroke="#e6bb78" stroke-width="4"/><circle class="map-point-inner" cx="${p.x}" cy="${p.y}" r="18" fill="#d8b374" stroke="#fff" stroke-width="1.5"/><text x="${p.x}" y="${p.y+7}" font-size="22" text-anchor="middle" fill="#122338" font-weight="bold">${esc(p.icon)}</text><text class="map-svg-label-small" x="${p.x}" y="${p.y-36}" text-anchor="middle">${esc(lang()==='es'?p.es:p.en)}</text></g>`).join('');
+   return `<g id="gisBaseLayer">${baseLayers(type)}</g><g id="gisTerrainLayer">${terrain}</g><g id="gisRouteLayer"><path d="${routes[type]}" fill="none" stroke="#0a192b" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/><path d="${routes[type]}" fill="none" stroke="#ffcd78" stroke-width="7" stroke-dasharray="15 11" stroke-linecap="round"/></g><g id="gisMarkersLayer">${feat}</g><g pointer-events="none"><text class="map-svg-label" x="945" y="44" text-anchor="end">N ↑</text><text class="map-svg-label-small" x="20" y="595">SAMPLE AREA · NO REAL COORDINATES</text></g>`;
+ }
+ function selectFeature(id){
+  const p=features[current][id];if(!p)return;
+  info.innerHTML=`<strong>${esc(lang()==='es'?p.es:p.en)}</strong><p>${esc(lang()==='es'?p.b:p.a)}</p>`;
+ }
+ function updateLabels(){
+  if(viewer.hidden)return;
+  const t=state();
+  byId('mapDemoLabel').textContent=t.preview;
+  byId('mapDemoTitle').textContent=titles[current][lang()==='es'?1:0];
+  byId('mapDemoIntro').textContent=t.intro[current];
+  byId('mapLayersLabel').textContent=t.layers;
+  byId('mapToolsLabel').textContent=t.tools;
+  byId('mapInfoLabel').textContent=t.features;
+  byId('markerLayerLabel').textContent=t.markers[current];
+  byId('routeLayerLabel').textContent=t.routes[current];
+  byId('terrainLayerLabel').textContent=t.terrain[current];
+  byId('mapHelpText').textContent=t.help;
+  byId('gisMapDisclaimer').textContent=t.disclaimer;
+  byId('gisMapBackToTop').textContent='↑ '+t.back;
+  top.querySelector('span').textContent=t.back;
+ }
+ function render(){
+  scene.innerHTML=sceneFor(current);
+  ['Markers','Route','Terrain'].forEach((k,i)=>byId('gis'+k+'Layer').style.display=byId(['layerMarkers','layerRoutes','layerTerrain'][i]).checked?'':'none');
+  info.innerHTML=`<strong>${lang()==='es'?'Explorador de mapas':'Map Explorer'}</strong><p>${state().prompt}</p>`;
+  setView();updateLabels();
+ }
+ window.openGisDemo=(index)=>{
+  current=Math.min(2,Math.max(0,Number(index)||0));
+  viewer.hidden=false;view={x:0,y:0,w:1000,h:620};
+  ['layerMarkers','layerRoutes','layerTerrain'].forEach(id=>byId(id).checked=true);
+  render();viewer.scrollIntoView({behavior:'smooth',block:'start'});
+ };
+ byId('mapDemoClose').addEventListener('click',()=>{viewer.hidden=true;byId('gis').scrollIntoView({behavior:'smooth'});});
+ const zoom=(factor,anchorX=view.x+view.w/2,anchorY=view.y+view.h/2)=>{
+  const nw=Math.min(1300,Math.max(190,view.w*factor)),nh=nw*.62;
+  view={x:anchorX-(anchorX-view.x)*(nw/view.w),y:anchorY-(anchorY-view.y)*(nh/view.h),w:nw,h:nh};setView();
+ };
+ byId('mapZoomIn').addEventListener('click',()=>zoom(.75));
+ byId('mapZoomOut').addEventListener('click',()=>zoom(1.3));
+ byId('mapReset').addEventListener('click',()=>{view={x:0,y:0,w:1000,h:620};setView();});
+ [['layerMarkers','gisMarkersLayer'],['layerRoutes','gisRouteLayer'],['layerTerrain','gisTerrainLayer']].forEach(([input,target])=>{
+  byId(input).addEventListener('change',e=>byId(target).style.display=e.target.checked?'':'none');
+ });
+ function svgCoordinates(event){
+  const rect=scene.getBoundingClientRect();return {x:view.x+(event.clientX-rect.left)/rect.width*view.w,y:view.y+(event.clientY-rect.top)/rect.height*view.h};
+ }
+ scene.addEventListener('wheel',e=>{e.preventDefault();const p=svgCoordinates(e);zoom(e.deltaY>0?1.12:.88,p.x,p.y)},{passive:false});
+ scene.addEventListener('pointerdown',e=>{
+  if(e.target.closest('[data-feature]'))return;
+  scene.setPointerCapture(e.pointerId);
+  drag={x:e.clientX,y:e.clientY,vx:view.x,vy:view.y};scene.classList.add('dragging');
+ });
+ scene.addEventListener('pointermove',e=>{
+  if(!drag)return;
+  const r=scene.getBoundingClientRect();view.x=drag.vx-(e.clientX-drag.x)/r.width*view.w;view.y=drag.vy-(e.clientY-drag.y)/r.height*view.h;setView();
+ });
+ const endDrag=()=>{drag=null;scene.classList.remove('dragging');};
+ scene.addEventListener('pointerup',endDrag);scene.addEventListener('pointercancel',endDrag);
+ scene.addEventListener('click',e=>{const f=e.target.closest('[data-feature]');if(f)selectFeature(Number(f.dataset.feature));});
+ scene.addEventListener('keydown',e=>{const f=e.target.closest('[data-feature]');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();selectFeature(Number(f.dataset.feature));}});
+ // Follow website language changes without changing the V10 translation logic.
+ ['langEn','langEs'].forEach(id=>byId(id)?.addEventListener('click',()=>{if(!viewer.hidden)render();else top.querySelector('span').textContent=state().back;}));
+})();
+</script>
+<script>
+/* ZANZONEZ V12 — LIVE OSM + CONCEPTUAL THEMATIC OVERLAYS
+   Real OSM geography below illustrative sample data (not surveyed locations).
+   Leaflet only loads on user selection, no offline tile prefetch/caching.
+   The existing V11 SVG viewer is retained as offline fallback. */
+(() => {
+  const el=id=>document.getElementById(id);
+  const host=el('osmMap'), bar=el('osmModebar'), status=el('osmTileStatus'), modeBtn=el('mapModeToggle');
+  const scene=el('interactiveGisMap'), viewer=el('gisMapDemo');
+  const sampleSets=[
+    {center:[20.6085,-105.2330],zoom:16,color:'#d6b577',mode:'Tourist',real:true,points:[
+      [20.61036,-105.23511,'1','Malecón','Malecón'],
+      [20.60823,-105.23479,'2','Our Lady of Guadalupe Church','Parroquia de Nuestra Señora de Guadalupe'],
+      [20.60981,-105.22974,'3','Cerro de la Cruz lookout','Mirador Cerro de la Cruz'],
+      [20.60585,-105.23349,'4','Isla del Río Cuale','Isla del Río Cuale']
+    ]},
+    {center:[20.668,-105.390],zoom:11,color:'#59b9cf',mode:'Fishing',points:[
+      [20.660,-105.310,'A','Example marine marker A','Punto marino de ejemplo A'],
+      [20.682,-105.383,'B','Example marine marker B','Punto marino de ejemplo B'],
+      [20.634,-105.447,'C','Example marine marker C','Punto marino de ejemplo C'],
+      [20.701,-105.478,'D','Example marine marker D','Punto marino de ejemplo D']
+    ]},
+    {center:[20.795,-105.074],zoom:12,color:'#e6c77f',mode:'Survival',points:[
+      [20.776,-105.100,'1','Demo trail entry','Entrada ficticia al sendero'],
+      [20.784,-105.070,'2','Demo ridge waypoint','Punto ficticio de cresta'],
+      [20.811,-105.057,'3','Demo reference point','Punto ficticio de referencia'],
+      [20.832,-105.039,'4','Demo campsite','Campamento ficticio']
+    ]}
+  ];
+  let leafletPromise=null,map=null,tileLayer=null,layerGroups={},current=0,live=false,forceIllustration=false,tileProviderBlocked=false;
+  const isEs=()=>document.documentElement.lang==='es';
+  const localPreview = location.protocol === 'file:' || location.protocol === 'data:' || location.protocol === 'about:';
+  const officialOSM = () => {
+    const d=sampleSets[current];
+    const lat=d.center[0],lon=d.center[1];
+    return 'https://www.openstreetmap.org/#map='+d.zoom+'/'+lat+'/'+lon;
+  };
+  const note=()=>isEs()?'Basemap real de OpenStreetMap; rutas, puntos y líneas temáticas ilustrativos, NO verificados.':'Real OpenStreetMap basemap; themed routes, markers and contours are illustrative, NOT verified.';
+  const lbl=(en,es)=>isEs()?es:en;
+  function showIllustration(message=''){
+    live=false;host.hidden=true;scene.hidden=false;bar.hidden=false;
+    modeBtn.textContent=lbl('Show OpenStreetMap','Ver OpenStreetMap');
+    status.textContent=message||lbl('Illustrated / offline','Ilustración / sin conexión');
+    if(map)map.invalidateSize();
+  }
+  function showLive(){
+    if(!map)return;
+    live=true;forceIllustration=false;host.hidden=false;scene.hidden=true;bar.hidden=false;
+    modeBtn.textContent=lbl('Illustrated view','Vista ilustrada');
+    status.textContent=lbl('OSM basemap • demo overlays','Base OSM • capas de muestra');
+    setTimeout(()=>map.invalidateSize(),65);
+  }
+  function loadLeaflet(){
+    if(window.L)return Promise.resolve();
+    if(leafletPromise)return leafletPromise;
+    const css=document.createElement('link');css.rel='stylesheet';css.href='assets/vendor/leaflet-1.9.4/leaflet.css';document.head.appendChild(css);
+    leafletPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');script.src='assets/vendor/leaflet-1.9.4/leaflet.js';
+      script.onload=()=>window.L?resolve():reject(new Error('Leaflet unavailable'));
+      script.onerror=()=>reject(new Error('Leaflet unavailable'));
+      document.head.appendChild(script);
+    });
+    return leafletPromise;
+  }
+  function createMap(){
+    if(map)return;
+    const L=window.L;
+    map=L.map(host,{zoomControl:false,scrollWheelZoom:true,preferCanvas:true,attributionControl:true});
+    L.control.zoom({position:'topleft'}).addTo(map);
+    tileLayer=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
+      maxZoom:18,minZoom:3,detectRetina:false,updateWhenIdle:true,
+      errorTileUrl:'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs='
+    }).addTo(map);
+    let errors=0;
+    tileLayer.on('tileerror',()=>{
+      errors++;
+      if(errors>=2&&live){tileProviderBlocked=true;forceIllustration=true;showIllustration(lbl('Map tiles unavailable — illustrated fallback','Mosaicos no disponibles — vista ilustrada'));}
+    });
+    tileLayer.on('tileload',()=>{errors=0;});
+    layerGroups={markers:L.layerGroup().addTo(map),routes:L.layerGroup().addTo(map),terrain:L.layerGroup().addTo(map)};
+  }
+  function clear(){Object.values(layerGroups).forEach(g=>g.clearLayers());}
+  function renderTheme(){
+    if(!map)return;
+    const L=window.L,data=sampleSets[current];clear();
+    map.setView(data.center,data.zoom,{animate:false});
+    const coords=data.points.map(p=>[p[0],p[1]]);
+    const title=data.real?lbl('Landmark location from OpenStreetMap · sample walking route','Ubicación del sitio según OpenStreetMap · ruta a pie de muestra'):lbl('Illustrative sample — not a measured location','Muestra ilustrativa — ubicación no verificada');
+    for(const p of data.points){
+      const marker=L.marker([p[0],p[1]],{
+        icon:L.divIcon({className:'',html:'<div class="osm-demo-marker">'+p[2]+'</div>',iconSize:[30,30],iconAnchor:[15,15]})
+      });
+      const name=isEs()?p[4]:p[3];
+      marker.bindPopup('<strong>'+name+'</strong><p>'+title+'</p>');
+      marker.on('click',()=>{el('gisMapInfo').innerHTML='<strong>'+name+'</strong><p>'+title+'</p>';});
+      layerGroups.markers.addLayer(marker);
+    }
+    L.polyline(coords,{color:'#0c2238',weight:8,opacity:.65}).addTo(layerGroups.routes);
+    L.polyline(coords,{color:data.color,weight:4,dashArray:current===1?'6 10':'10 7',opacity:.95}).addTo(layerGroups.routes);
+    // Thematic curves are schematic styling only. NEVER present as actual depths/contours.
+    const radii=current===1?[1800,3300,4900]:current===2?[900,1650,2600]:[180,340,520];
+    radii.forEach((radius,i)=>L.circle(data.center,{radius,stroke:true,color:current===1?'#3fc4e0':data.color,weight:1.5,opacity:.42-i*.07,fill:false,dashArray:'5 9',interactive:false}).addTo(layerGroups.terrain));
+    applyLayers();
+    const info=el('gisMapInfo');
+    info.innerHTML='<strong>'+lbl('OpenStreetMap • sample overlays','OpenStreetMap • capas de muestra')+'</strong><p>'+note()+'</p>';
+    el('mapDemoIntro').textContent=note();
+    el('gisMapDisclaimer').textContent=lbl('SAMPLE OVERLAYS ONLY · Not for real navigation, fishing or emergencies','SOLO CAPAS DE MUESTRA · No usar para navegación, pesca ni emergencias');
+  }
+  function applyLayers(){
+    if(!map)return;
+    const pairs=[['layerMarkers','markers'],['layerRoutes','routes'],['layerTerrain','terrain']];
+    for(const [id,key] of pairs){const group=layerGroups[key];if(el(id).checked){if(!map.hasLayer(group))map.addLayer(group);}else if(map.hasLayer(group))map.removeLayer(group);}
+  }
+  const orig=window.openGisDemo;
+  window.openGisDemo=function(index){
+    current=Math.min(2,Math.max(0,Number(index)||0));
+    orig(index); // responsive SVG renders immediately, including when offline.
+    forceIllustration=false;
+    bar.hidden=false;
+    if(localPreview || tileProviderBlocked){
+      // Local file previews cannot supply the HTTPS Referer required by OSM's volunteer-run tile server.
+      // Keep full interactive SVG demo and offer the official geographic OSM map in a new tab.
+      host.hidden=true; scene.hidden=false; live=false;
+      modeBtn.textContent=lbl('Open geographic map ↗','Abrir mapa geográfico ↗');
+      status.textContent=tileProviderBlocked?lbl('Live tiles unavailable · demo view','Mosaicos no disponibles · demo'):lbl('Local preview · thematic demo','Vista local · demo temático');
+      el('mapDemoIntro').textContent=lbl(
+        'Interactive thematic sample. Open the real geographic area in OpenStreetMap (separate tab); live tiles require a hosted HTTPS site.',
+        'Muestra temática interactiva. Abra el área geográfica real en OpenStreetMap (otra pestaña); los mosaicos en vivo requieren un sitio HTTPS.');
+      return;
+    }
+    status.textContent=lbl('Loading OpenStreetMap…','Cargando OpenStreetMap…');
+    loadLeaflet().then(()=>{
+      if(viewer.hidden||forceIllustration)return;
+      createMap();renderTheme();showLive();
+    }).catch(()=>{if(!viewer.hidden)showIllustration(lbl('Offline: illustrated map available','Sin conexión: mapa ilustrado disponible'));});
+  };
+  modeBtn.addEventListener('click',()=>{
+    if(localPreview || tileProviderBlocked){window.open(officialOSM(),'_blank','noopener,noreferrer');return;}
+    if(live){forceIllustration=true;showIllustration();}
+    else if(map){renderTheme();showLive();}
+    else window.openGisDemo(current);
+  });
+  el('mapDemoClose').addEventListener('click',()=>{host.hidden=true;bar.hidden=true;live=false;scene.hidden=false;});
+  el('mapZoomIn').addEventListener('click',()=>{if(live&&map)map.zoomIn();});
+  el('mapZoomOut').addEventListener('click',()=>{if(live&&map)map.zoomOut();});
+  el('mapReset').addEventListener('click',()=>{if(live&&map)map.setView(sampleSets[current].center,sampleSets[current].zoom);});
+  ['layerMarkers','layerRoutes','layerTerrain'].forEach(id=>el(id).addEventListener('change',applyLayers));
+  ['langEn','langEs'].forEach(id=>el(id).addEventListener('click',()=>{
+    if(!viewer.hidden&&map){renderTheme();if(live)showLive();}
+    if(!bar.hidden)modeBtn.textContent=(localPreview||tileProviderBlocked)?lbl('Open geographic map ↗','Abrir mapa geográfico ↗'):(live?lbl('Illustrated view','Vista ilustrada'):lbl('Show OpenStreetMap','Ver OpenStreetMap'));
+  }));
+})();
+</script>
+<script>
+/* V14 additions — data-first UI, no network submissions, and bilingual copy. */
+(() => {
+'use strict';
+const $=id=>document.getElementById(id);
+const dict={
+ en:{
+  filterLabel:'Show editions', all:'All editions', english:'English', spanish:'Español', count:n=>n+' editions displayed',
+  guideTop:'PRODUCT ROADMAP',guideTitle:'What these map products will become',guideNotice:'Illustrative previews show the planned experience. Verified ArcGIS layers, metadata, update dates and sample exports are future work.',
+  touristName:'Tourist & Travel',touristText:'Planned: visitor landmarks, roads, curated routes, destination notes and printable area maps.',touristStatus:'Concept preview · Data not validated',
+  fishingName:'Fishing Maps',fishingText:'Planned: coastal reference layers, launch-point information, depth data from licensed sources and coverage notes.',fishingStatus:'Concept preview · Not for navigation',
+  survivalName:'Survival Maps',survivalText:'Planned: terrain context, documented access, trail classifications and emergency-information references.',survivalStatus:'Concept preview · Not for emergencies',
+  eyebrow:'LET\'S COLLABORATE',title:'Start a conversation',description:'Maps, publishing, music, creative work or a business idea: tell us what you have in mind.',
+  why:'BUSINESS INQUIRIES',lead:'Find the right connection',leadDesc:'Pick the division that fits, describe your project, then copy the message or open it in your email app.',
+  step1:'Choose a division.',step2:'Describe your project or question.',step3:'Copy the message or open it as an email draft.',
+  safety:'Please leave out passwords, ID numbers or payment details.',division:'Business division',topic:'What are you interested in?',details:'Brief project details',topicPlaceholder:'e.g., a custom map of Bahía de Banderas',detailsPlaceholder:'Describe your goals, general scope, or question...',hint:'Nothing is sent from this page. Your email app opens with the message addressed to contacto@zanzonez.com.',copy:'Copy inquiry',draft:'Open email draft ↗',footer:'Contact',
+  missing:'Add a subject and brief project details first.',copied:'Message copied. Please send it to contacto@zanzonez.com.',copyFallback:'Copy is blocked here. Select the text from the opened draft instead.',draftOpen:'Your email app should open with the message addressed and ready to send.',draftPrefix:'Inquiry for',subject:'Subject',message:'Message',preview:''
+ },
+ es:{
+  filterLabel:'Mostrar ediciones',all:'Todas las ediciones',english:'Inglés',spanish:'Español',count:n=>n+' ediciones visibles',
+  guideTop:'HOJA DE RUTA',guideTitle:'El futuro de estos productos cartográficos',guideNotice:'Las vistas ilustradas muestran la experiencia prevista. Las capas verificadas de ArcGIS, los metadatos, las fechas de actualización y los mapas de muestra son trabajos futuros.',
+  touristName:'Turismo y viajes',touristText:'Planeado: sitios turísticos, carreteras, rutas seleccionadas, información de destinos y mapas imprimibles.',touristStatus:'Vista conceptual · Datos sin validar',
+  fishingName:'Mapas de pesca',fishingText:'Planeado: capas de referencia costera, información de puntos de salida, profundidades de fuentes licenciadas y cobertura.',fishingStatus:'Vista conceptual · No usar para navegación',
+  survivalName:'Mapas de supervivencia',survivalText:'Planeado: terreno, accesos documentados, clasificación de senderos y referencias de emergencia.',survivalStatus:'Vista conceptual · No usar en emergencias',
+  eyebrow:'COLABOREMOS',title:'Iniciemos una conversación',description:'Mapas, publicaciones, música, trabajo creativo o una idea de negocio: cuéntanos qué tienes en mente.',
+  why:'CONSULTAS DE NEGOCIOS',lead:'Encuentra el contacto adecuado',leadDesc:'Elige la división adecuada, describe tu proyecto y copia el mensaje o ábrelo en tu aplicación de correo.',
+  step1:'Elige una división.',step2:'Describe tu proyecto o pregunta.',step3:'Copia el mensaje o ábrelo como borrador de correo.',
+  safety:'No incluyas contraseñas, números de identificación ni datos de pago.',division:'División empresarial',topic:'¿Qué te interesa?',details:'Resumen del proyecto',topicPlaceholder:'Ej.: un mapa personalizado de Bahía de Banderas',detailsPlaceholder:'Describe tus objetivos, alcance general o pregunta...',hint:'Nada se envía desde esta página. Tu aplicación de correo se abre con el mensaje dirigido a contacto@zanzonez.com.',copy:'Copiar consulta',draft:'Abrir borrador de correo ↗',footer:'Contacto',
+  missing:'Primero agrega un asunto y los detalles del proyecto.',copied:'Mensaje copiado. Envíalo a contacto@zanzonez.com.',copyFallback:'No se pudo copiar aquí. Selecciona el texto del borrador.',draftOpen:'Tu aplicación de correo debería abrirse con el mensaje dirigido y listo para enviar.',draftPrefix:'Consulta para',subject:'Asunto',message:'Mensaje',preview:''
+ }
+};
+const ids={editionFilterLabel:'filterLabel',editionAll:'all',editionEn:'english',editionEs:'spanish',gisGuideEyebrow:'guideTop',gisGuideTitle:'guideTitle',gisGuideNotice:'guideNotice',touristGuideName:'touristName',touristGuideText:'touristText',touristGuideStatus:'touristStatus',fishingGuideName:'fishingName',fishingGuideText:'fishingText',fishingGuideStatus:'fishingStatus',survivalGuideName:'survivalName',survivalGuideText:'survivalText',survivalGuideStatus:'survivalStatus',contactEyebrow:'eyebrow',contactTitle:'title',contactDescription:'description',contactWhy:'why',contactLead:'lead',contactLeadDesc:'leadDesc',contactStep1:'step1',contactStep2:'step2',contactStep3:'step3',contactSafety:'safety',contactDivisionLabel:'division',contactTopicLabel:'topic',contactDetailsLabel:'details',contactDraftHint:'hint',copyInquiry:'copy',draftInquiry:'draft',footerContactLink:'footer'};
+const lang=()=>document.documentElement.lang==='es'?'es':'en';
+function paint(){
+ const a=dict[lang()];
+ Object.entries(ids).forEach(([id,key])=>{if($(id))$(id).textContent=a[key]});
+ $('inquiryTopic').placeholder=a.topicPlaceholder;$('inquiryDetails').placeholder=a.detailsPlaceholder;
+ document.querySelector('#inquiryDivision option[value="Business Ventures"]').textContent=lang()==='es'?'Productos digitales':'Digital Products';
+ const filter=window.zanzonezEditionFilter||'ALL';
+ const count=filter==='ALL'?8:4;
+ $('bookCount').textContent=a.count(count);
+}
+window.zanzonezEditionFilter='ALL';
+function selectEdition(value){
+ window.zanzonezEditionFilter=value;
+ document.querySelectorAll('.edition-btn').forEach(b=>{let active=b.dataset.edition===value;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
+ if(typeof renderBooks==='function')renderBooks();
+ paint();
+}
+document.querySelectorAll('.edition-btn').forEach(b=>b.addEventListener('click',()=>selectEdition(b.dataset.edition)));
+function message(){
+ const division=$('inquiryDivision').value,subject=$('inquiryTopic').value.trim(),details=$('inquiryDetails').value.trim(),a=dict[lang()];
+ if(!subject||!details){$('inquiryStatus').textContent=a.missing;return null}
+ return {subject:`Zanzonez — ${division} — ${subject}`,body:`${a.draftPrefix}: ${division}\n${a.subject}: ${subject}\n\n${a.message}:\n${details}`};
+}
+$('copyInquiry').addEventListener('click',async()=>{
+ const m=message();if(!m)return;
+ const text=m.subject+'\n\n'+m.body;
+ try{await navigator.clipboard.writeText(text);$('inquiryStatus').textContent=dict[lang()].copied}
+ catch(e){const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:-9999px;left:-9999px';document.body.append(ta);ta.select();const ok=document.execCommand('copy');ta.remove();$('inquiryStatus').textContent=ok?dict[lang()].copied:dict[lang()].copyFallback;}
+});
+const CONTACT_EMAIL='contacto@zanzonez.com';
+$('draftInquiry').addEventListener('click',()=>{
+ const m=message();if(!m)return;
+ window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent(m.subject)+'&body='+encodeURIComponent(m.body);
+ $('inquiryStatus').textContent=dict[lang()].draftOpen;
+});
+$('inquiryForm').addEventListener('submit',e=>e.preventDefault());
+['langEn','langEs'].forEach(id=>$(id).addEventListener('click',()=>{paint();$('inquiryStatus').textContent=''}));
+paint();
+})();
+</script>
+</body>
+</html>

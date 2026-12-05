@@ -1,0 +1,13 @@
+// Zanzonez site: static assets only, served by the Worker "zanzonez-claude".
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "zanzonez-claude",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "workers_dev": true,
+  "preview_urls": true
+}
