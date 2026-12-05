@@ -37,7 +37,7 @@ Page source marker: `<meta name="zanzonez-build" content="V17 2026-12-05">`.
 | Previous versions | `2b8057b5` (commit `2a95663`, V17 before the demo-label fix); `d495c7f8` (starter Worker) |
 | Push-to-live time | about 1.5 minutes |
 | Custom domain | none; zanzonez.com stays unattached until Carlos approves |
-| Contact | `contacto@zanzonez.com` → contacto@zanzonez.com (Email Routing rule, Active) |
+| Contact | `contacto@zanzonez.com` → Carlos's inbox (Email Routing rule, Active) |
 
 Live checks (Dec 5):
 - All 27 served files match the repository by SHA-256. README, release notes, `wrangler.jsonc` and `_headers` return 404.
